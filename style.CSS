@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #0b5394;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Main Section */
+section {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Services */
+.services {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+}
+
+.card h3 {
+    color: #0b5394;
+}
+
+/* Call to Action */
+.cta {
+    background-color: #0b5394;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}           
